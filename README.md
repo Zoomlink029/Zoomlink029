@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm zoomlink</h1>
-<h3 align="center">A master's student from China</h3>
+<h3 align="center">A graduate student navigating the rough and tumble of academic life</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=zoomlink029&label=Profile%20views&color=0e75b6&style=flat" alt="zoomlink029" /> </p>
 
